@@ -1,0 +1,59 @@
+﻿body{font-family:'microsoft yahei';background:#d9ccb3;}
+.header{width:100%;min-width:1200px;height: 819px;}
+.header-box{width: 1000px;height: 819px;margin:0 auto;position: relative;}
+.header-box .nav{background:#FFF;position:absolute;top:17px;right:-4px;width:250px;height: 22px;}
+.header-box .nav a{color: #807f7f;margin: 0 15px;}
+.header-box span{color: blue;font-weight:600;}
+.header-box strong{color: #7371d2;margin-right: 15px;}
+.header-box .p1{position: absolute;bottom:288px;left: 43px;line-height: 20px;}
+.header-box .p2{position: absolute;bottom:211px;left: 43px;line-height: 20px;}
+.header-box .p3{position: absolute;bottom:188px;left: 43px;line-height: 20px;}
+.header-box .p4{position: absolute;bottom:145px;left: 43px;line-height: 20px;}
+
+.top .logo{display:block;width:350px;height:200px;position:fixed;top:10px;left:100px;background: url(../images/logo.png) no-repeat;}
+.top .status{position: absolute;top:390px;right: 120px;height:16px;line-height:16px;width:260px;text-align: right;font-size:16px;z-index:6;display:none;}
+.top .text{width:770px;height:230px;position:absolute;top:200px;left:110px;font-family:'microsoft yahei';}
+.top .title{width:400px;height:40px;line-height:40px;font-size:30px;font-weight:bold;position:absolute;top:125px;color:#2b2b2b;left:340px}
+.text p{color:#333333;margin: 5px 0;font-size: 15px;line-height: 20px;}
+.text strong{color:#663300;font-size:18px;font-weight:600;}
+.text span{color:#ad200b;font-size:18px;}
+.text em{font-size:15px;color:#cc0000;}
+.header-box .status em{margin-right: 10px;}
+.header-box .status a{color:#111;}
+
+.pangniu{width:770px;height:auto;position:absolute;left:110px;font-family:'microsoft yahei';}
+.pangniu p{float:left;width:100%;}
+.pangniu p img{float:left;margin-right:30px;box-shadow:0 -5px 24px rgba(0,0,0,0.8);margin-bottom:20px}
+.center-head{width: 100%;height: 800px;padding-top:50px;background: url(../images/center-bg.jpg) no-repeat top center fixed;}
+.center-head .top{width:987px;height: 200px;margin: 0 auto;background: url(../images/header-bg.png) no-repeat center top;position: relative;left:200px;}
+.center-head .top .nav{position:absolute;top:-32px;right:70px;background: url(../images/nav_bg.png) no-repeat left top;}
+.center-head .top .nav a{display:block;float:left;width:96px;height:30px;color:#4e1d13;line-height:30px;text-align:left;text-indent:2em;}
+.center-head .middle{width:987px;height:550px;margin:0 auto;background: url(../images/middle.jpg) repeat-y center top;position: relative;left:200px;font-family:'microsoft yahei';}
+.center-head .base{width:993px;height:47px;margin:0 auto;margin-top:-6px;background: url(../images/base.png) repeat-y center top;position: relative;left:200px;}
+.center-cen{width: 100%;height: auto;}
+.center-cen > div{width:1000px;height: auto;margin: 0 auto;}
+.center-bottom{width: 100%;height: 422px;}
+.center-bottom > div{width:1000px;height: 422px;margin: 0 auto;position: relative;}
+
+
+	/*下载中心*/
+	h3{font-size:18px;}
+	h3 span{font-size:18px;margin-right:10px}
+	h3 em{font-size:12px;margin-left:20px}
+	#downloadCenter{width:699px;margin-left:0px;padding:30px 0px 0px 40px;position:absolute;}
+	#downloadCenter .downBox{margin-bottom:00px;}
+	#downloadCenter .downBox dl{width:680px;line-height:24px;color:#958c89;margin-bottom:20px;}
+	#downloadCenter .downBox dl dt{color:#5b0a10;display:inline;}
+	#downloadCenter .downBox dl dd{color:#5b0a10;margin-right:16px;display:inline;}
+	#downloadCenter .downBox dl dd span{color:#333;}
+	#downloadCenter .downBox .downlist li{margin:0 4px 10px 0;display:inline-block;*display:inline;}
+	#downloadCenter .down_shuoming{line-height:23px;position:relative;margin-top:-20px;}
+	#downloadCenter .down_shuoming dd{overflow:hidden;color:#9e9586!important;}
+	#downloadCenter .down_shuoming dt{float:left;}
+	#downloadCenter .tips{line-height:28px;font-weight:normal;color:#5b0a10;margin-bottom:40px;}
+	#downloadCenter .tips span{color:#5b0a10;}
+	.download_list{float:left;}
+	.download_list li{float:left;width:185px;margin:0px 30px 20px 0px;display:inline;}
+	.download_list li a{width:185px;height:90px;line-height:90px;text-align:center;font-size:16px;color:#000;background:url(../images/a_bg.png) no-repeat left top;display:block;}
+	.download_list li.txt_line2 a{height:57px;line-height:23px;padding-top:11px;}
+	.download_list li a:hover{background-position:left bottom;text-decoration:none;}
